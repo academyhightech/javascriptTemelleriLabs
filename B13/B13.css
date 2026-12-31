@@ -1,0 +1,25 @@
+* { box-sizing: border-box }
+body {
+  margin: 0; padding: clamp(24px, 9vh, 100px) 5vw;
+  background: #e8efec; color: #153448;
+  font: 18px/1.5 "Segoe UI", sans-serif;
+}
+main {
+  margin: auto; max-width: 440px; background: #fffdf6;
+  padding: clamp(20px, 6vw, 40px); border-top: 9px solid #056757;
+  box-shadow: 0 16px 40px #17395218; position: relative;
+}
+main::after {
+  content: ""; position: absolute; inset: 100% 0 auto; height: 10px;
+  background: linear-gradient(135deg,#fffdf6 50%,transparent 51%) 0 0/20px 10px,
+    linear-gradient(225deg,#fffdf6 50%,transparent 51%) 0 0/20px 10px;
+}
+header,.tutar { display: flex; justify-content: space-between; align-items: baseline; flex-wrap: wrap; gap: 8px }
+header { color: #056757; font-weight: 700 }
+h1 { margin: 28px 0 4px; font: bold 36px/1.18 Georgia,serif }
+#durum,footer { color: #455e68; font-size: 16px; margin: 0 }
+pre { margin: 26px 0 0; padding: 20px 0; border-block: 2px dashed #97aaa8;
+  font: 17px/2 Consolas,monospace; white-space: pre-wrap; overflow-wrap: anywhere }
+.tutar { font-weight: 600; margin: 16px 0 32px }
+strong { font: bold 32px/1.3 Georgia,serif; color: #056757; overflow-wrap: anywhere }
+footer { text-align: center }

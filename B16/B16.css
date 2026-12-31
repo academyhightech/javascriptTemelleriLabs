@@ -1,0 +1,20 @@
+*{box-sizing:border-box}
+body{max-width:1050px;margin:auto;padding:24px 4%;background:#f4f8fb;color:#19364d;font:18px/1.45 "Segoe UI",sans-serif;overflow-wrap:anywhere}
+header,.tutar,.ikili{display:flex;gap:16px;align-items:baseline;justify-content:space-between;flex-wrap:wrap}
+header{border-bottom:2px solid #086ab3;padding-bottom:12px;font-weight:bold}
+h1,h2,h3,p,pre{margin:8px 0}h1{font-size:clamp(28px,4vw,38px)}
+.ikili{align-items:start;margin:20px 0;gap:28px}
+form{background:white;padding:14px 24px;flex:1;min-width:0;border-top:6px solid #15568b;box-shadow:0 5px 16px #19364d14}
+#B{border-color:#007565}
+.alan{display:grid;grid-template-columns:1fr minmax(74px,32%);gap:6px;align-items:center;padding:8px 0;border-top:1px solid #c3d1db}
+input,button{font:inherit;padding:7px;color:inherit;border-radius:4px;border:1px solid #587487;text-align:center;min-width:0}
+button{background:#144f82;color:white;font-weight:600;cursor:pointer;width:100%;margin-top:8px;padding:10px}
+#B button{background:#00695c}button:hover{filter:brightness(.84)}button:disabled{opacity:.55;cursor:default}
+:focus-visible{outline:3px solid #ae4c00;outline-offset:3px}
+.hata{grid-column:1/-1;color:#92230d}.hata:empty{display:none}
+[aria-invalid]{border:2px solid #92230d}
+section{margin-top:18px;padding:12px 16px;background:#f0f6fa}h3{font-size:1em}
+pre{white-space:pre-wrap;overflow-wrap:anywhere;font:16px/1.55 Consolas,monospace;min-height:3.1em}
+.tutar{border-top:1px dashed #718ca4;padding-top:6px}strong{font-size:1.4em}
+.ileti,footer,small{font-size:16px}
+@media(max-width:740px){.ikili{display:block}form{margin-bottom:24px;padding:12px 16px}body{font-size:17px}}

@@ -1,0 +1,12 @@
+const hamAd = "  Ayran  ";
+const ad = hamAd.trim();
+const tostFiyati = 40;
+const ayranFiyati = 15;
+const tostAdedi = 1;
+const ayranAdedi = 2;
+const tostTutari = tostFiyati * tostAdedi;
+const ayranTutari = ayranFiyati * ayranAdedi;
+const toplam = tostTutari + ayranTutari;
+console.log(`Tost × ${tostAdedi} · ${tostTutari} TL`);
+console.log(`${ad} × ${ayranAdedi} · ${ayranTutari} TL`);
+console.log(`Toplam ${toplam} TL`);

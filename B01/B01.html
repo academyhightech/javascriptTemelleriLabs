@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="tr"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>İlk programım · Kantin fişi</title>
+<style>
+*{box-sizing:border-box}body{margin:6vh auto;padding:0 5vw;max-width:1050px;background:#f7f5ef;color:#16324a;font:18px/1.55 Calibri,Arial,sans-serif}
+header{padding-bottom:10px;border-bottom:2px solid #195464;font-weight:bold}main{display:grid;grid-template-columns:1.3fr 1fr;gap:32px;align-items:start}
+h1{font: bold clamp(30px,4vw,45px)/1.18 Georgia}h2{font-size:22px}pre{background:#153348;color:white;padding:18px;white-space:pre-wrap;overflow-wrap:anywhere;border-radius:8px;font:16px/1.7 Consolas,monospace}
+aside{background:white;padding:24px;border-top:7px solid #087567;box-shadow:0 4px 15px #183d5110}aside p{display:flex;justify-content:space-between}
+strong{color:#006357}hr{border:0;border-top:2px dashed #b3b8b9}li{margin-bottom:10px}small{color:#466576}summary{cursor:pointer;color:#006357}section{min-width:0}
+@media(max-width:730px){main{grid-template-columns:1fr;gap:12px}aside{grid-row:1}pre{font-size:14px}}
+</style>
+<header>JavaScript Temelleri　/　B01　·　İlk programım</header>
+<h1>Bir tost ve bir ayran kaç lira?</h1>
+<main><section><h2>Fiyatı değiştirin, fişi inceleyin</h2>
+<pre id="kod"></pre>
+<ol><li>Aynı klasördeki <code>B01.js</code> dosyasını bir metin düzenleyicisinde açın.</li>
+<li>İkinci satırda <code>15</code> yerine <code>"15"</code> yazın. Toplamı tahmin edin. Dosyayı kaydedip bu sayfayı yenileyin.</li>
+<li>Yalnızca tırnakları kaldırın. Dosyayı kaydedip fişi yenileyin. Toplamın yeniden 55 TL olduğunu doğrulayın.</li>
+<li>Ayran fiyatını tırnaksız 20 yapın. Bu kez ne bekliyorsunuz? Kaydedip sayfayı yenileyin. Deney bitince fiyatı tekrar 15 yapıp kaydedin ve sayfayı yenileyin.</li></ol>
+<details><summary>Sonucu nasıl açıklarız?</summary><p>40 ve 15 iki sayıdır. Toplamları 55 eder. İkinci değer metin olduğunda JavaScript 40’ı da metne çevirir. İki metin yan yana gelince 4015 görünür. İkinci değer 20 sayısıysa toplam 60 olur.</p></details></section>
+<aside><small>KAMPÜS KANTİNİ　/　ÖRNEK FİŞ</small><h2>Sipariş 01</h2><hr><p>Tost <span id="tost"></span></p><p>Ayran <span id="ayran"></span></p><hr><p><b>Toplam</b> <strong id="toplam"></strong></p><small>Fiyatlar eğitim amaçlıdır.</small></aside></main><p><a href="../README.md">Çalıştırma yönergesi</a></p>
+<script src="B01.js"></script><script src="ekran.js"></script></html>

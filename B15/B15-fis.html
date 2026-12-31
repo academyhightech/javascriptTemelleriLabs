@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Siparişim · Kampüs Kantini</title>
+  <link rel="stylesheet" href="./B14.css">
+  <script type="module" src="./B15.mjs"></script>
+</head>
+<body>
+  <header>Kampüs Kantini <small>JavaScript Temelleri / B15</small></header>
+  <main>
+    <form id="siparis" autocomplete="off">
+      <h1>Siparişiniz</h1>
+      <p id="kural">Her ürün için 0–99 arasında bir adet girin. Ürünü çıkarmak için 0 yazın.</p>
+      <div>
+        <label for="tost">Tost <small>—</small></label>
+        <input disabled id="tost" type="text" inputmode="numeric" value="1"
+          aria-describedby="kural tostHata">
+        <p id="tostHata" class="hata"></p>
+      </div>
+      <div>
+        <label for="ayran">Ayran <small>—</small></label>
+        <input disabled id="ayran" type="text" inputmode="numeric" value="1"
+          aria-describedby="kural ayranHata">
+        <p id="ayranHata" class="hata"></p>
+      </div>
+      <button type="submit" disabled>Fişi güncelle</button>
+      <p id="ileti" role="status">Terminalde node B15-sunucu.mjs çalıştırıp fiş adresini açın.</p>
+      <button id="tekrar" type="button" hidden>Yeniden dene</button>
+    </form>
+    <section aria-labelledby="baslik">
+      <h2 id="baslik">Son geçerli fiş</h2>
+      <p id="durum">Hazırlanıyor</p>
+      <pre id="satirlar"></pre>
+      <p class="tutar">Toplam <strong id="toplam">—</strong></p>
+      <footer>Eğitim amaçlıdır. Ödeme alınmaz.</footer>
+    </section>
+  </main>
+</body>
+</html>

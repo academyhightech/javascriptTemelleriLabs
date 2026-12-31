@@ -1,0 +1,40 @@
+<!doctype html><html lang="tr"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>İki sipariş · Kampüs Kantini</title>
+<link rel="stylesheet" href="B16.css"><script type="module" src="B16.mjs"></script>
+</head><body><header>Kampüs Kantini <small>JavaScript Temelleri / B16</small></header>
+<main><h1>İki ayrı sipariş</h1>
+<p id="bilgi" role="status">Terminalde node B16-sunucu.mjs çalıştırın ve fiş adresini açın.</p>
+<p id="kurallar" hidden><span id="adetKural"></span> <span id="paraKural">Bütçeyi 1–6 rakamla tam TL olarak yazın.</span></p>
+<button type="button" id="tekrar" hidden>Yeniden dene</button>
+<div class="ikili">
+<form id="A" aria-labelledby="Aad" autocomplete="off"><h2 id="Aad">Sipariş A</h2>
+<div class="alan"><label for="A0">Ürün 1</label>
+<input id="A0" type="text" inputmode="numeric" value="1" aria-describedby="adetKural A0h" disabled>
+<span class="hata" id="A0h"></span></div>
+<div class="alan"><label for="A1">Ürün 2</label>
+<input id="A1" type="text" inputmode="numeric" value="1" aria-describedby="adetKural A1h" disabled>
+<span class="hata" id="A1h"></span></div>
+<div class="alan"><label for="A2">Bütçe (TL)</label>
+<input id="A2" type="text" inputmode="numeric" value="55" aria-describedby="paraKural A2h" disabled>
+<span class="hata" id="A2h"></span></div>
+<button type="submit" disabled>A fişini güncelle</button>
+<section aria-label="A son geçerli fişi"><h3>Son geçerli fiş · A</h3>
+<pre></pre><p class="tutar">Toplam <strong>—</strong></p>
+<p class="karar"></p></section><p class="ileti" role="status"></p></form>
+<form id="B" aria-labelledby="Bad" autocomplete="off"><h2 id="Bad">Sipariş B</h2>
+<div class="alan"><label for="B0">Ürün 1</label>
+<input id="B0" type="text" inputmode="numeric" value="1" aria-describedby="adetKural B0h" disabled>
+<span class="hata" id="B0h"></span></div>
+<div class="alan"><label for="B1">Ürün 2</label>
+<input id="B1" type="text" inputmode="numeric" value="0" aria-describedby="adetKural B1h" disabled>
+<span class="hata" id="B1h"></span></div>
+<div class="alan"><label for="B2">Bütçe (TL)</label>
+<input id="B2" type="text" inputmode="numeric" value="40" aria-describedby="paraKural B2h" disabled>
+<span class="hata" id="B2h"></span></div>
+<button type="submit" disabled>B fişini güncelle</button>
+<section aria-label="B son geçerli fişi"><h3>Son geçerli fiş · B</h3>
+<pre></pre><p class="tutar">Toplam <strong>—</strong></p>
+<p class="karar"></p></section><p class="ileti" role="status"></p></form>
+</div></main>
+<footer>Eğitim amaçlıdır. Ödeme alınmaz. Sayfayı yenilemek iki siparişi de sıfırlar.</footer></body></html>
