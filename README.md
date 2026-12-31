@@ -1,6 +1,6 @@
 # JavaScript Temelleri · Kantin Fişi
 
-Prof. Dr. Ismail KIRBAS · academy/hightech · 2027 sürümü
+Prof. Dr. İsmail KIRBAŞ · academy/hightech · 2027 sürümü
 
 [Örnekleri ZIP olarak indirin](https://github.com/academyhightech/javascriptTemelleriLabs/archive/refs/heads/main.zip) ve arşivi açın. Kitabın v0.1.2 örnekleriyle uyumludur.
 
